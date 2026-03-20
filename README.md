@@ -57,6 +57,22 @@ pytest
 Manual completo:
 - [docs/manual-de-uso.md](C:/Users/Rodrigo/recomendacoes/ctmbr-article-spec-kit/docs/manual-de-uso.md)
 
+## Integracao com Spec Kit
+
+Este repositorio agora tambem esta acoplado ao Spec Kit com:
+
+- [/.specify](C:/Users/Rodrigo/recomendacoes/ctmbr-article-spec-kit/.specify) para scripts e templates do fluxo spec-driven
+- [/.codex/commands](C:/Users/Rodrigo/recomendacoes/ctmbr-article-spec-kit/.codex/commands) com comandos `/speckit.*` para uso no Codex
+
+Fluxo tipico no agente:
+
+- `/speckit.constitution`
+- `/speckit.specify`
+- `/speckit.clarify`
+- `/speckit.plan`
+- `/speckit.tasks`
+- `/speckit.implement`
+
 ## Modelos disponiveis
 
 - `popularity`
