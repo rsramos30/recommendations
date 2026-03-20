@@ -1,0 +1,8 @@
+name: lightgcn
+family: lightgcn
+parameters:
+  embedding_dim: 24
+  layers: 2
+  epochs: 10
+  learning_rate: 0.02
+  weight_decay: 0.0001

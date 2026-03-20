@@ -1,0 +1,2 @@
+/speckit.plan
+Use Python 3.11+, PyTorch, PyTorch Geometric e RecBole. Estruture o projeto como um workbench de pesquisa, não como SaaS. Use formato canônico em Parquet para datasets. Crie módulos para ingestão de dados, geração de split cronológico, baselines, modelo CTMBR, avaliação, explicabilidade e export para paper. Use outputs reproduzíveis por run com config congelada, métricas, tabelas, figuras e resumo Markdown. Prefira uma arquitetura simples e modular, com CLI mínima para preparar dados, treinar, avaliar e exportar artefatos do manuscrito.

@@ -1,0 +1,1 @@
+Implemente as Fases 8, 9 e 10 do backlog relacionadas a explicabilidade, export de tabelas/figuras e preparação do manuscrito. Não adicione web app ou API. O objetivo é gerar artefatos diretamente aproveitáveis no paper.

@@ -1,0 +1,1 @@
+Leia a constituição, o plano e as tasks. Implemente a Fase 2 e a Fase 3 do backlog: pipeline de avaliação, métricas principais, baselines Popularity, ItemKNN, BPR-MF, LightGCN e um baseline sequencial escolhido explicitamente no código/config. Gere exemplos de outputs seguindo os contratos definidos em `contracts/`.

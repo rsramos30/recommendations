@@ -1,0 +1,1 @@
+Implemente a Fase 4 e a Fase 5 do backlog: `HeterogeneousGraphView`, encoder estrutural, `TemporalSequenceView`, encoder temporal e mecanismo de fusão. Mantenha o código modular e alinhado ao protocolo experimental. Gere pelo menos um experimento smoke do CTMBR estrutural e uma ablação sem o módulo temporal.

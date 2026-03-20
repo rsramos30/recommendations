@@ -1,0 +1,11 @@
+product_id,product_name,aisle_id,department_id
+2001,Banana,1,1
+2002,Apple,1,1
+2003,Spinach,2,1
+2004,Yogurt,3,3
+2005,Whole Milk,3,3
+2006,Sourdough Bread,4,2
+2007,Sea Salt Chips,5,4
+2008,Granola Bites,5,4
+2009,Avocado,1,1
+2010,Free Range Eggs,6,3

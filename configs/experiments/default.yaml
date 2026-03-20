@@ -1,0 +1,7 @@
+name: default
+seed: 42
+eval_k: 10
+evaluation_partitions:
+  - valid
+  - test
+explanation_examples: 3

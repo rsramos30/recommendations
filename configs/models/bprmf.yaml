@@ -1,0 +1,7 @@
+name: bprmf
+family: bprmf
+parameters:
+  embedding_dim: 24
+  epochs: 12
+  learning_rate: 0.03
+  weight_decay: 0.0001

@@ -1,0 +1,1 @@
+Leia `memory/constitution.md`, `specs/001-ctmbr-article-workbench/spec.md`, `plan.md`, `research.md`, `data-model.md` e `tasks.md`. Em seguida, implemente apenas a Fase 0 e a Fase 1 com testes de contrato e integração mínimos. Não implemente CTMBR ainda. Primeiro entregue estrutura de repositório, parser canônico, split cronológico e exports básicos de metadados.

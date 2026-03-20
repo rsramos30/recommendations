@@ -1,0 +1,15 @@
+name: ctmbr_full
+family: ctmbr
+parameters:
+  recent_window: 6
+  feature_dim: 64
+  use_structural: true
+  use_temporal: true
+  use_multimodal: true
+  use_causal: true
+  use_explainability: true
+  structural_weight: 0.35
+  temporal_weight: 0.35
+  multimodal_weight: 0.20
+  stable_weight: 0.10
+  recency_decay: 0.75

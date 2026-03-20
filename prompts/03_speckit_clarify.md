@@ -1,0 +1,2 @@
+/speckit.clarify
+Foque nas seguintes ambiguidades: 1) qual baseline sequencial será obrigatório na v1; 2) qual métrica de calibração será usada na v1; 3) qual método de explicabilidade será adotado como padrão; 4) se o tracking será MLflow local, W&B ou outro; 5) se o dataset Amazon entra na v1 ou fica para fase posterior; 6) qual será a definição operacional de long tail; 7) qual protocolo exato de próxima cesta será usado em H&M e Instacart; 8) se texto+metadados bastam para a multimodalidade inicial ou se imagem entra desde a primeira iteração.

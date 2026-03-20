@@ -1,0 +1,8 @@
+name: hm_sample
+parser: hm
+version: sample-v1
+raw_dir: data/raw/hm_sample
+canonical_dir: data/canonical/hm_sample
+source: local-sample-hm
+license: sample-only
+split_seed: 42

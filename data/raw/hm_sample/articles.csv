@@ -1,0 +1,11 @@
+article_id,prod_name,product_type_name,product_group_name,graphical_appearance_name,colour_group_name,section_name,garment_group_name,detail_desc,department_name
+1001,Floral Dress,dress,Garment upper body,Solid,Red,Ladieswear,Dresses,Soft floral dress,Dresses
+1002,Slim Jeans,jeans,Garment lower body,Solid,Blue,Menswear,Trousers,Stretch slim jeans,Denim
+1003,Cotton Shirt,shirt,Garment upper body,Striped,White,Menswear,Shirts,Cotton button shirt,Shirts
+1004,Street Sneakers,sneakers,Shoes,Solid,White,Sport,Shoes,Low top street sneakers,Shoes
+1005,Leather Bag,bag,Accessories,Solid,Brown,Accessories,Bags,Compact leather bag,Accessories
+1006,Wool Scarf,scarf,Accessories,Checked,Gray,Accessories,Scarves,Warm wool scarf,Accessories
+1007,Pleated Skirt,skirt,Garment lower body,Solid,Black,Ladieswear,Skirts,Pleated midi skirt,Skirts
+1008,Utility Jacket,jacket,Garment upper body,Solid,Olive,Ladieswear,Jackets,Light utility jacket,Jackets
+1009,Ankle Boots,boots,Shoes,Solid,Black,Shoes,Shoes,Classic ankle boots,Shoes
+1010,Silk Blouse,blouse,Garment upper body,Solid,Cream,Ladieswear,Blouses,Silk evening blouse,Blouses

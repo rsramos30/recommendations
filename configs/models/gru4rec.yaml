@@ -1,0 +1,8 @@
+name: gru4rec
+family: gru4rec
+parameters:
+  max_seq_len: 10
+  embedding_dim: 24
+  hidden_dim: 32
+  epochs: 20
+  learning_rate: 0.01

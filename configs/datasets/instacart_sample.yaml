@@ -1,0 +1,8 @@
+name: instacart_sample
+parser: instacart
+version: sample-v1
+raw_dir: data/raw/instacart_sample
+canonical_dir: data/canonical/instacart_sample
+source: local-sample-instacart
+license: sample-only
+split_seed: 42
